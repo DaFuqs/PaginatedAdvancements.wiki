@@ -1,6 +1,6 @@
 You can add entirely new advancement frames, including custom colors, via data pack (or included in your mod).
 
-You can specify additional resonance drops, or edit existing ones, by placing json files in the directory: `<data_pack_or_mod_name>/advancement_frame_types`
+You can specify additional resonance drops, or edit existing ones, by placing json files in the directory: `assets/<data_pack_or_mod_name>/advancement_frame_types`
 
 # Properties:
 * `texture_sheet`: The path to a texture file containing your custom advancement frame textures. Each frame has a size of 26x26 pixels and comes in a obtained & unobtained variant, placed directly on top of another. ([Reference](https://github.com/DaFuqs/PaginatedAdvancements/blob/master/src/main/resources/assets/paginatedadvancements/textures/gui/frames.png))
