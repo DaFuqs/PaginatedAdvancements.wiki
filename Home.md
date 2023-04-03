@@ -1,4 +1,4 @@
-Make your advancement screen not suck!
+Make your advancement screen not suck
 
 Paginated Advancements completely overhauls the advancement screen by adding a load of features:
 
