@@ -1,6 +1,6 @@
 You can add entirely new advancement frames, including custom colors, via data pack (or included in your mod).
 
-You can specify additional resonance drops, or edit existing ones, by placing json files in the directory: `assets/<data_pack_or_mod_name>/advancement_frames`. It contains a list of elements with these properties:
+Specify which advancemwnts should use which frame by placing json files in the directory: `assets/<data_pack_or_mod_name>/advancement_frames`. It contains a list of elements with these properties:
 
 # Properties:
 * `advancement`: The identifier of an advancement
