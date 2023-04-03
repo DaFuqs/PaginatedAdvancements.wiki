@@ -5,28 +5,31 @@ You can specify additional resonance drops, or edit existing ones, by placing js
 # Properties:
 * `texture_sheet`: The path to a texture file containing your custom advancement frame textures. Each frame has a size of 26x26 pixels and comes in a obtained & unobtained variant, placed directly on top of another. ([Reference](https://github.com/DaFuqs/PaginatedAdvancements/blob/master/src/main/resources/assets/paginatedadvancements/textures/gui/frames.png))
 * `frames`: A list of frame entries, each containing:
-  * name: The name of your frame. Combined with your data packs id / mod id, this will make up this frames identifier
-  * x: The start x position of the frame in your texture sheet
-  * y: The start y position of the frame in your texture sheet
-  * formatting: The text color used for advancements with your custom frame (possible values: `black`, `dark_blue`, `dark_green`, `dark_aqua`, `dark_red`, `dark_purple`, `gold`, `gray`, `dark_gray`, `blue`, `green`, `aqua`, `red`, `light_purple`, `yellow`, `white`)
+  * `name`: The name of your frame. Combined with your data packs id / mod id, this will make up this frames identifier
+  * `x`: The start x position of the frame in your texture sheet
+  * `y`: The start y position of the frame in your texture sheet
+  * `item_offset_x` (optional): Moves the advancements item that much to the right (or left, if negative)
+  * `item_offset_y` (optional): Moves the advancements item that much down (or up, if negative)
+  * `formatting` (optional): The text color used for advancements with your custom frame (possible values: `black`, `dark_blue`, `dark_green`, `dark_aqua`, `dark_red`, `dark_purple`, `gold`, `gray`, `dark_gray`, `blue`, `green`, `aqua`, `red`, `light_purple`, `yellow`, `white`)
 
-# Example: The builtin additional frames
+# Example: Some builtin additional frames
 ```json
 {
   "texture_sheet": "textures/gui/frames.png",
   "frames": [
     {
-      "name": "progress",
-      "u": 78,
-      "v": 0,
-      "formatting": "red"
+      "name": "arrow",
+      "x": 0,
+      "y": 0,
+      "item_offset_x": -4,
+      "item_offset_y": 0,
+      "formatting": "yellow"
     },
     {
-      "name": "note",
-      "u": 0,
-      "v": 26,
-      "formatting": "blue"
+      "name": "squircle",
+      "x": 26,
+      "y": 0,
+      "formatting": "gray"
     }
-  ]
 }
 ```
