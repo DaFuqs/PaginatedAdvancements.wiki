@@ -13,6 +13,8 @@ You can specify additional resonance drops, or edit existing ones, by placing js
   * `formatting` (optional): The text color used for advancements with your custom frame (possible values: `black`, `dark_blue`, `dark_green`, `dark_aqua`, `dark_red`, `dark_purple`, `gold`, `gray`, `dark_gray`, `blue`, `green`, `aqua`, `red`, `light_purple`, `yellow`, `white`)
 
 # Example: Some builtin additional frames
+Since the frames are registered within Paginated Advancements itself, the frames identifiers will result in `paginatedadvancements:arrow` and `paginatedadvancements:squircle`
+
 ```json
 {
   "texture_sheet": "textures/gui/frames.png",
