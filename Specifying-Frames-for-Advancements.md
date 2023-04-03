@@ -2,7 +2,7 @@ You can add entirely new advancement frames, including custom colors, via data p
 
 Specify which advancemwnts should use which frame by placing json files in the directory: `assets/<data_pack_or_mod_name>/advancement_frames`. It contains a list of elements with these properties:
 
-# Properties:
+# Properties
 * `advancement`: The identifier of an advancement
 * `frame`: The identifier of a frame, either a vanilla frame (`minecraft:task`, `minecraft:goal` or `minecraft:challenge`), [one shipped with Paginated Advancements](https://github.com/DaFuqs/PaginatedAdvancements/blob/master/src/main/resources/assets/paginatedadvancements/advancement_frame_types/builtin.json) (like `paginatedadvancements:arrow`), or [your own entirely](https://github.com/DaFuqs/PaginatedAdvancements/wiki/Adding-Advancement-Frames)
 
