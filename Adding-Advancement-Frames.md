@@ -31,5 +31,6 @@ You can specify additional resonance drops, or edit existing ones, by placing js
       "y": 0,
       "formatting": "gray"
     }
+  ]
 }
 ```
